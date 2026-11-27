@@ -22,7 +22,7 @@
           </p>
           <p>Questa informativa vale per tutti i servizi Hubstra: il sito e il modulo di richiesta demo, la piattaforma web di gestione ordini e consegne, il tracciamento pubblico dell’ordine e l’app mobile <strong>Hubstra Delivery</strong> per iOS e Android.</p>
           <h2>1. Titolare del trattamento</h2>
-          <p>Il Titolare del trattamento dei dati personali è Giovanni Colasanto, con sede legale in Via Andrea Doria 15, Molfetta BA 70056, P. IVA IT09007480727, contattabile all’indirizzo PEC giovanni.colasanto@pec.it o all’indirizzo email ordinario assistenza@hubstra.it.</p>
+          <p>Il Titolare del trattamento dei dati personali è Giovanni Colasanto, con sede legale in Via Andrea Doria 15, Molfetta BA 70056, P. IVA IT09007480727, contattabile all’indirizzo PEC giovanni.colasanto@pec.it o all’indirizzo email ordinario giovanni.colasanto@fastsite.it.</p>
           <p><strong>Ruoli.</strong> Per i dati dei visitatori del sito e di chi richiede una demo, il Titolare agisce come titolare autonomo. Per i dati inseriti dalle aziende che utilizzano la piattaforma (ordini, destinatari, utenti, corrieri), l’azienda cliente determina finalità e mezzi del trattamento e il Titolare opera come suo Responsabile del trattamento ai sensi dell’art. 28 GDPR; in questo caso le richieste degli interessati possono essere rivolte anche all’azienda cliente. In particolare, per i dati dei destinatari delle consegne il titolare del trattamento è l’azienda che effettua la consegna.</p>
           <h2>2. Tipologie di dati trattati</h2>
           <p>I servizi trattano le seguenti categorie di dati personali:</p>

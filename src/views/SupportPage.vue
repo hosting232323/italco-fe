@@ -59,7 +59,7 @@ import LandingHeader from '@/components/landing/LandingHeader.vue';
 import LandingMenuDialog from '@/components/landing/LandingMenuDialog.vue';
 
 // Email di assistenza pubblica, la stessa indicata nell'informativa privacy.
-const supportEmail = 'assistenza@hubstra.it';
+const supportEmail = 'giovanni.colasanto@fastsite.it';
 
 const previousTitle = document.title;
 
