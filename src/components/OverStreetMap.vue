@@ -173,7 +173,7 @@ const drawRoute = async (coords) => {
   let data;
   try {
     const res = await fetch(
-      `https://router.project-osrm.org/route/v1/driving/${coordStr}?overview=full&geometries=geojson`
+      `https://osrm.fastsite.it/route/v1/driving/${coordStr}?overview=full&geometries=geojson`
     );
     data = await res.json();
   } catch {

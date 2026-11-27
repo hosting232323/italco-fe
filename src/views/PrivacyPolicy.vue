@@ -18,12 +18,12 @@
             ai sensi degli artt. 13 e 14 del Regolamento UE 2016/679 (GDPR)
           </p>
           <p class="privacy-date">
-            Data di ultima modifica: 09/11/2026
+            Data di ultima modifica: 27/11/2026
           </p>
           <p>Questa informativa vale per tutti i servizi Hubstra: il sito e il modulo di richiesta demo, la piattaforma web di gestione ordini e consegne, il tracciamento pubblico dell’ordine e l’app mobile <strong>Hubstra Delivery</strong> per iOS e Android.</p>
           <h2>1. Titolare del trattamento</h2>
-          <p>Il Titolare del trattamento dei dati personali è Giovanni Colasanto, con sede legale in Via Andrea Doria 15, Molfetta BA 70056, P. IVA IT09007480727, contattabile all’indirizzo email giovanni.colasanto@pec.it.</p>
-          <p><strong>Ruoli.</strong> Per i dati dei visitatori del sito e di chi richiede una demo, il Titolare agisce come titolare autonomo. Per i dati inseriti dalle aziende che utilizzano la piattaforma (ordini, destinatari, utenti, corrieri), l’azienda cliente determina finalità e mezzi del trattamento e il Titolare opera come suo Responsabile del trattamento ai sensi dell’art. 28 GDPR; in questo caso le richieste degli interessati possono essere rivolte anche all’azienda cliente.</p>
+          <p>Il Titolare del trattamento dei dati personali è Giovanni Colasanto, con sede legale in Via Andrea Doria 15, Molfetta BA 70056, P. IVA IT09007480727, contattabile all’indirizzo PEC giovanni.colasanto@pec.it o all’indirizzo email ordinario assistenza@hubstra.it.</p>
+          <p><strong>Ruoli.</strong> Per i dati dei visitatori del sito e di chi richiede una demo, il Titolare agisce come titolare autonomo. Per i dati inseriti dalle aziende che utilizzano la piattaforma (ordini, destinatari, utenti, corrieri), l’azienda cliente determina finalità e mezzi del trattamento e il Titolare opera come suo Responsabile del trattamento ai sensi dell’art. 28 GDPR; in questo caso le richieste degli interessati possono essere rivolte anche all’azienda cliente. In particolare, per i dati dei destinatari delle consegne il titolare del trattamento è l’azienda che effettua la consegna.</p>
           <h2>2. Tipologie di dati trattati</h2>
           <p>I servizi trattano le seguenti categorie di dati personali:</p>
           <ul>
@@ -49,6 +49,7 @@
               <strong>Dati relativi agli ordini</strong>
               <ul>
                 <li>Nominativo del destinatario</li>
+                <li>Numero di telefono del destinatario, usato per inviare l’SMS con il link di tracciamento</li>
                 <li>Indirizzo di consegna e CAP</li>
                 <li>Date di consegna previste e reali</li>
                 <li>Stato e tipologia dell’ordine</li>
@@ -57,6 +58,7 @@
                 <li>Firma del destinatario e documentazione fotografica</li>
                 <li>Identificativi esterni dell’ordine</li>
               </ul>
+              <p>I dati dei destinatari non sono raccolti presso di loro: provengono dal punto vendita dell’azienda cliente, che li inserisce o li importa nella piattaforma, oppure dal gestionale Euronics (SIEM) quando l’azienda cliente ne importa gli ordini.</p>
             </li>
             <li>
               <strong>Dati logistici e di pianificazione</strong>
@@ -112,14 +114,14 @@
           <p><strong>Quando viene rilevata la posizione.</strong> La rilevazione è avviata dall’utente delivery con il pulsante “Attiva” del banner del borderò e termina quando il borderò viene completato. Con più corrieri sullo stesso borderò la posizione è condivisa da uno solo alla volta, che può passare il controllo a un collega. All’interno di tale intervallo la posizione è rilevata in modo continuativo e trasmessa al gestionale, <strong>anche quando l’app è in secondo piano o lo schermo è bloccato</strong>. Al di fuori di tale intervallo l’app non rileva né trasmette alcun dato di posizione. L’attivazione della posizione è necessaria per lavorare sul borderò: senza di essa le operazioni di ritiro, attività e chiusura ordine non sono disponibili.</p>
           <p><strong>Trasparenza della rilevazione.</strong> Per tutta la durata della rilevazione il dispositivo segnala che la localizzazione è attiva: su Android tramite una notifica persistente, su iOS tramite l’indicatore di sistema. L’utente delivery può interrompere la rilevazione in qualsiasi momento revocando i permessi di posizione, fotocamera e galleria dalle impostazioni del dispositivo; in tal caso le funzioni che dipendono da tali permessi non saranno disponibili.</p>
           <p><strong>Finalità.</strong> Coordinamento e ottimizzazione dei giri di consegna, aggiornamento dello stato degli ordini, tracciabilità delle attività di consegna, informazione del destinatario sull’avanzamento della consegna e sicurezza dell’operatore durante il servizio.</p>
-          <p><strong>Base giuridica.</strong> Esecuzione del rapporto contrattuale (art. 6.1.b GDPR) e legittimo interesse del Titolare e dell’azienda cliente all’organizzazione e alla sicurezza del servizio logistico (art. 6.1.f GDPR). Il trattamento è effettuato nel rispetto dell’art. 4 della L. 300/1970 (Statuto dei lavoratori): l’azienda cliente, in qualità di datore di lavoro e titolare del trattamento dei dati dei propri collaboratori, è responsabile di ottenere l’accordo sindacale o l’autorizzazione dell’Ispettorato Territoriale del Lavoro, ove previsti, prima di attivare la rilevazione della posizione dei propri corrieri.</p>
-          <p><strong>Conservazione dei dati di posizione.</strong> Per ogni corriere la piattaforma conserva soltanto l’ultima posizione ricevuta, che viene sostituita a ogni nuovo invio. Non viene registrato lo storico degli spostamenti. Restano registrati la data e l’ora in cui la posizione è stata attivata, passata a un altro corriere e chiusa per ciascun borderò, senza coordinate, per il tempo necessario alle finalità indicate. I registri tecnici indicati al punto 2 sono conservati per il tempo necessario alla sicurezza e alla correzione degli errori.</p>
+          <p><strong>Base giuridica.</strong> Esecuzione del contratto con l’azienda cliente, di cui il corriere è parte o collaboratore (art. 6.1.b GDPR), e legittimo interesse dell’azienda cliente e del Titolare all’organizzazione e alla sicurezza del servizio logistico (art. 6.1.f GDPR). Non si usa il consenso del corriere come base giuridica: il consenso di un lavoratore non è libero e senza posizione il borderò non può essere eseguito. I permessi di posizione, fotocamera e galleria richiesti dal sistema operativo sono un’autorizzazione tecnica all’uso del dispositivo. Il trattamento è effettuato nel rispetto dell’art. 4 della L. 300/1970 (Statuto dei lavoratori): l’azienda cliente, in qualità di datore di lavoro e titolare del trattamento dei dati dei propri collaboratori, è responsabile di ottenere l’accordo sindacale o l’autorizzazione dell’Ispettorato Territoriale del Lavoro, ove previsti, prima di attivare la rilevazione della posizione dei propri corrieri.</p>
+          <p><strong>Conservazione dei dati di posizione.</strong> Per ogni corriere la piattaforma conserva soltanto l’ultima posizione ricevuta, che viene sostituita a ogni nuovo invio. Non viene registrato lo storico degli spostamenti. Restano registrati la data e l’ora in cui la posizione è stata attivata, passata a un altro corriere e chiusa per ciascun borderò, senza coordinate, per 12 mesi. I tempi di conservazione degli altri dati sono indicati al punto 9.</p>
           <p><strong>Chi vede la posizione.</strong> Durante la consegna di un ordine la posizione più recente del corriere è visibile al destinatario tramite il link di tracciamento ricevuto via SMS, valido 90 giorni dall’emissione, e agli utenti dell’azienda cliente autorizzati a consultare l’ordine. Il link non mostra il numero di telefono del destinatario.</p>
-          <p><strong>Limiti di utilizzo.</strong> I dati di geolocalizzazione non sono utilizzati per finalità di controllo a distanza dell’attività lavorativa del singolo, né per valutazioni automatizzate o processi decisionali automatizzati sui lavoratori. L’accesso ai dati è limitato al personale autorizzato per le sole finalità organizzative sopra indicate.</p>
+          <p><strong>Limiti di utilizzo.</strong> I dati di geolocalizzazione non sono usati per valutare il singolo corriere (per esempio per misurarne la produttività o per sanzioni disciplinari), né per valutazioni automatizzate o processi decisionali automatizzati sui lavoratori. L’accesso ai dati è limitato al personale autorizzato per le sole finalità organizzative sopra indicate.</p>
           <h2>4. Finalità del trattamento</h2>
           <p>I dati personali sono trattati per le seguenti finalità:</p>
           <ul>
-            <li>Gestione e organizzazione degli ordini di elettrodomestici e altri articoli</li>
+            <li>Gestione e organizzazione degli ordini di merci e articoli di ogni genere</li>
             <li>Pianificazione e coordinamento delle attività di consegna</li>
             <li>Assegnazione degli ordini agli utenti delivery</li>
             <li>Fornitura del servizio di tracciamento dell’ordine ai clienti finali tramite link dedicato</li>
@@ -136,7 +138,7 @@
             <li>Esecuzione di un contratto o di misure precontrattuali, comprese quelle richieste dall’interessato con il modulo demo (art. 6.1.b GDPR)</li>
             <li>Adempimento di obblighi legali (art. 6.1.c GDPR)</li>
             <li>Legittimo interesse alla gestione logistica e organizzativa del servizio, alla sicurezza della piattaforma e alla gestione delle richieste professionali ricevute (art. 6.1.f GDPR)</li>
-            <li>Consenso dell’interessato, ove richiesto, per esempio per i permessi di posizione, fotocamera e galleria del dispositivo (art. 6.1.a GDPR)</li>
+            <li>Consenso dell’interessato (art. 6.1.a GDPR), solo ove espressamente richiesto: non è la base giuridica del trattamento della posizione dei corrieri (vedi punto 3)</li>
           </ul>
           <p>Il conferimento dei dati contrassegnati come necessari è indispensabile per usare il servizio o completare il modulo di richiesta; in mancanza non è possibile procedere.</p>
           <h2>6. Modalità di trattamento e sicurezza</h2>
@@ -147,20 +149,44 @@
             <li>Aziende clienti e fornitori che utilizzano la piattaforma, limitatamente ai dati dei propri ordini e dei propri corrieri</li>
             <li>Utenti delivery incaricati della consegna</li>
             <li>Fornitori di servizi IT, hosting e posta elettronica, necessari al funzionamento dei servizi</li>
-            <li>Fornitori di servizi tecnici di cui la piattaforma si avvale: Resend (invio delle email), Stripe (gestione dell’abbonamento e dei pagamenti delle aziende clienti: i dati della carta sono inseriti direttamente su Stripe e non transitano dai server del Titolare), Vonage (invio degli SMS ai destinatari delle consegne) e Telegram (avvisi tecnici interni su errori e controlli del servizio) e Cloudflare (distribuzione delle pagine web e rete di consegna dei contenuti). Google (mappe e suggerimento degli indirizzi nei moduli degli operatori). Per una parte delle ricerche di indirizzi la piattaforma usa anche un servizio gestito direttamente dal Titolare</li>
+            <li>
+              Fornitori di servizi tecnici di cui la piattaforma si avvale:
+              <ul>
+                <li>Cloudflare: distribuzione delle pagine web e rete di consegna dei contenuti; tutto il traffico verso la piattaforma, comprese le richieste all’API (ordini, foto, firme, posizioni), passa dalla sua rete</li>
+                <li>Resend: invio delle email</li>
+                <li>Vonage: invio degli SMS ai destinatari delle consegne</li>
+                <li>Telegram: avvisi tecnici interni su errori e controlli del servizio</li>
+                <li>Stripe: gestione dell’abbonamento e dei pagamenti delle aziende clienti; i dati della carta sono inseriti direttamente su Stripe e non transitano dai server del Titolare</li>
+                <li>Google: mappe e suggerimento degli indirizzi nei moduli degli operatori, e caratteri tipografici (Google Fonts) caricati dalle pagine del sito e della piattaforma, che comportano la trasmissione dell’indirizzo IP a Google</li>
+                <li>OpenStreetMap: mappe e tracciati sulle mappe, che comportano la trasmissione dell’indirizzo IP e dell’area visualizzata ai server della Fondazione OpenStreetMap</li>
+              </ul>
+            </li>
+            <li>Servizi gestiti direttamente dal Titolare sui propri server in Italia: parte delle ricerche di indirizzi e il calcolo dei percorsi (OSRM)</li>
+            <li>Euronics (gestionale SIEM), come fonte degli ordini importati dall’azienda cliente</li>
             <li>Consulenti tecnici e legali</li>
             <li>Autorità competenti, ove richiesto dalla legge</li>
           </ul>
-          <p>I soggetti terzi operano come Responsabili del trattamento o Titolari autonomi, ove applicabile. I dati non sono diffusi né ceduti a fini pubblicitari o di marketing. I server applicativi e il database sono gestiti direttamente dal Titolare presso la propria sede in Italia. Le copie di sicurezza periodiche del database e dei file (foto, firme e documenti) sono conservate su un server separato, anch’esso in Italia e gestito dal Titolare. Le pagine web dei siti e della piattaforma sono distribuite tramite Cloudflare Pages (Cloudflare, Inc.), che può trattare indirizzi IP e dati tecnici di navigazione anche fuori dall’Unione Europea. L’invio delle email è affidato a Resend.</p>
+          <p>I soggetti terzi operano come Responsabili del trattamento o Titolari autonomi, ove applicabile. I dati non sono diffusi né ceduti a fini pubblicitari o di marketing. I server applicativi e il database sono gestiti direttamente dal Titolare presso la propria sede in Italia. Le copie di sicurezza periodiche del database e dei file (foto, firme e documenti) sono conservate su un server separato, anch’esso in Italia e gestito dal Titolare. Le pagine web dei siti e della piattaforma sono distribuite tramite Cloudflare Pages (Cloudflare, Inc.), che può trattare indirizzi IP e dati tecnici di navigazione, e il traffico verso l’API, anche fuori dall’Unione Europea.</p>
           <h2>8. Trasferimento dei dati extra UE</h2>
-          <p>Alcuni dei fornitori indicati al punto 7, ad esempio Resend, Stripe, Telegram, Google e Cloudflare, possono trattare dati in Paesi al di fuori dell’Unione Europea. Qualora i dati personali siano trasferiti verso tali Paesi, il trasferimento avverrà nel rispetto degli artt. 44 e seguenti del GDPR, mediante l’adozione di garanzie adeguate, quali Clausole Contrattuali Standard.</p>
+          <p>Alcuni fornitori indicati al punto 7 trattano dati in Paesi al di fuori dell’Unione Europea. Il trasferimento avviene nel rispetto degli artt. 44 e seguenti del GDPR, con le garanzie seguenti:</p>
+          <ul>
+            <li>Cloudflare (Stati Uniti): Data Privacy Framework UE-USA e clausole contrattuali standard</li>
+            <li>Google (Stati Uniti): Data Privacy Framework UE-USA e clausole contrattuali standard</li>
+            <li>Stripe (Irlanda, con trasferimenti verso gli Stati Uniti): Data Privacy Framework UE-USA e clausole contrattuali standard</li>
+            <li>Resend (Stati Uniti): clausole contrattuali standard</li>
+            <li>Vonage (Stati Uniti e Regno Unito): clausole contrattuali standard e, per il Regno Unito, decisione di adeguatezza</li>
+            <li>Telegram (Emirati Arabi Uniti e altri Paesi): clausole contrattuali standard</li>
+            <li>OpenStreetMap (Regno Unito): decisione di adeguatezza</li>
+          </ul>
           <h2>9. Periodo di conservazione</h2>
           <p>I dati personali sono conservati per il tempo strettamente necessario al perseguimento delle finalità indicate e, successivamente, per il periodo previsto dalla normativa vigente in materia civilistica e fiscale. In particolare:</p>
           <ul>
-            <li>dati di posizione: vedi punto 3</li>
-            <li>richieste di demo: salvate nell’archivio della piattaforma e inviate via email ai referenti commerciali, per il tempo necessario a gestire la richiesta e l’eventuale seguito precontrattuale. Possono essere cancellate prima su richiesta dell’interessato</li>
-            <li>registri tecnici delle richieste, rapporti di errore dell’app e avvisi tecnici interni: per il tempo necessario alla sicurezza e alla correzione degli errori</li>
-            <li>dati degli ordini, foto e firma di consegna: per la durata del rapporto con l’azienda cliente, che decide per quanto tempo conservarli; alla cessazione del contratto sono cancellati o restituiti</li>
+            <li>ultima posizione del corriere: fino al successivo invio; eventi di attivazione e chiusura della posizione (senza coordinate): 12 mesi</li>
+            <li>richieste di demo: 12 mesi dalla richiesta, salvo seguito contrattuale; possono essere cancellate prima su richiesta dell’interessato</li>
+            <li>registri tecnici delle richieste e avvisi tecnici interni: 30 giorni</li>
+            <li>rapporti di errore dell’app: 12 mesi</li>
+            <li>link di tracciamento: 90 giorni dall’emissione; i token scaduti sono cancellati</li>
+            <li>dati degli ordini, foto e firma di consegna: 24 mesi dalla consegna, salvo diverso accordo con l’azienda cliente, che è il titolare dei dati; alla cessazione del contratto sono cancellati o restituiti entro 30 giorni</li>
             <li>copie di sicurezza di database e file: 20 giorni; i dati cancellati dal sistema restano nelle copie di sicurezza per un massimo di ulteriori 20 giorni</li>
             <li>dati dell’account: fino alla disattivazione dell’utente da parte dell’azienda cliente o dell’amministratore</li>
           </ul>
