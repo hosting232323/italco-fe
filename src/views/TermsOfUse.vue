@@ -18,9 +18,9 @@
             della piattaforma Hubstra e dell’app Hubstra Delivery
           </p>
           <p class="privacy-date">
-            Data di ultima modifica: 20/11/2026
+            Data di ultima modifica: 27/11/2026
           </p>
-          <p>I presenti Termini regolano l’uso dei servizi Hubstra: il sito e il modulo di richiesta demo, la piattaforma web di gestione ordini, consegne e RAEE, il tracciamento pubblico dell’ordine e l’app mobile <strong>Hubstra Delivery</strong> per iOS e Android. Usando i servizi dichiari di averli letti e di accettarli. Se utilizzi la piattaforma per conto di un’azienda, dichiari di avere il potere di vincolarla.</p>
+          <p>I presenti Termini regolano l’uso dei servizi Hubstra: il sito e il modulo di richiesta demo, la piattaforma web di gestione ordini, consegne e RAEE, il tracciamento pubblico dell’ordine e l’app mobile <strong>Hubstra Delivery</strong> per iOS e Android. Per usare i servizi il Cliente li accetta, insieme alle clausole indicate al punto 21, con le modalità descritte in quel punto. Se utilizzi la piattaforma per conto di un’azienda, dichiari di avere il potere di vincolarla.</p>
           <h2>1. Chi fornisce il servizio</h2>
           <p>Il servizio è fornito da Giovanni Colasanto, con sede legale in Via Andrea Doria 15, Molfetta BA 70056, P. IVA IT09007480727, contattabile all’indirizzo email giovanni.colasanto@pec.it (di seguito “Hubstra” o “il Fornitore”). Il trattamento dei dati personali è descritto nell’<a href="/privacy">informativa sulla privacy</a>, che fa parte integrante dei presenti Termini.</p>
           <h2>2. A chi è rivolto</h2>
@@ -35,7 +35,7 @@
           <h2>4. Cosa offre il servizio</h2>
           <p>Hubstra permette al Cliente di:</p>
           <ul>
-            <li>registrare e seguire gli ordini di elettrodomestici e altri articoli, con data e fascia di consegna;</li>
+            <li>registrare e seguire gli ordini di merci e articoli di ogni genere, con data e fascia di consegna;</li>
             <li>pianificare le consegne, organizzare i borderò, i mezzi e le zone di copertura e assegnarli agli utenti delivery;</li>
             <li>gestire i ritiri e i servizi collegati, compreso il modulo RAEE, dove attivato;</li>
             <li>far documentare la consegna dai corrieri con foto, firma del destinatario e note;</li>
@@ -81,6 +81,7 @@
             <li><strong>Addebito automatico.</strong> Il canone è addebitato ogni mese in modo automatico, con l’abbonamento che l’amministratore dell’attività sottoscrive dalla pagina di configurazione della piattaforma. Il pagamento avviene sulla pagina sicura del fornitore di pagamenti Stripe: il Fornitore non vede né conserva i dati della carta o del conto.</li>
             <li><strong>Variazioni del canone.</strong> Un nuovo importo concordato si applica dal rinnovo successivo, senza addebiti o crediti immediati.</li>
             <li><strong>Pagamento non riuscito.</strong> Se un addebito non va a buon fine, il Cliente deve aggiornare il metodo di pagamento dalla pagina di gestione dell’abbonamento. Finché il pagamento non è regolarizzato, il Fornitore può sospendere l’accesso dell’attività alla piattaforma; l’accesso è ripristinato appena il pagamento è confermato.</li>
+            <li><strong>Limiti d’uso e SMS.</strong> Il canone comprende un numero di SMS per attività indicato nell’accordo; gli SMS oltre quel numero sono addebitati a consumo, al prezzo concordato. Il Fornitore può limitare l’invio quando rileva un uso anomalo o abusivo e può fissare limiti ragionevoli di spazio per foto e documenti, dandone avviso al Cliente.</li>
             <li><strong>Accordi scritti.</strong> I pacchetti attivati e il canone sono indicati nell’accordo concluso con il Cliente. In mancanza di diverso accordo, il rapporto è regolato da questi Termini.</li>
           </ul>
           <h2>11. Disponibilità del servizio e copie di sicurezza</h2>
@@ -89,14 +90,75 @@
           <p>Nei limiti consentiti dalla legge, il Fornitore non risponde dei danni indiretti, del mancato guadagno, della perdita di opportunità commerciali o dei danni derivanti da dati inesatti inseriti dagli utenti, da uso non conforme ai presenti Termini, da ritardi o mancate consegne imputabili ai corrieri o al Cliente, o da malfunzionamenti di servizi di terzi. Quando una responsabilità sia accertata, il risarcimento è limitato, salvo dolo o colpa grave, a quanto pagato dal Cliente per il servizio nei dodici mesi precedenti l’evento. Nulla in questi Termini esclude o limita la responsabilità che per legge non può essere esclusa o limitata.</p>
           <h2>13. Durata, recesso e cessazione</h2>
           <p>L’abbonamento si rinnova ogni mese fino a disdetta. Il Cliente può disdirlo in qualsiasi momento dalla pagina di gestione dell’abbonamento: la disdetta ha effetto alla fine del periodo già pagato, fino ad allora il servizio resta attivo, e non dà diritto al rimborso del periodo in corso, salvo diverso accordo o obblighi di legge. Il Cliente può inoltre chiedere la disattivazione dei propri account, salvo quanto diversamente previsto dall’accordo concluso. Alla cessazione del rapporto i dati del Cliente sono cancellati o restituiti secondo i tempi indicati nell’informativa sulla privacy, e le copie di sicurezza sono eliminate entro i termini lì indicati. Restano in vigore, anche dopo la cessazione, le clausole che per loro natura devono sopravvivere, tra cui quelle su proprietà intellettuale, responsabilità e legge applicabile.</p>
-          <h2>14. Assistenza</h2>
+          <h2>14. Riservatezza</h2>
+          <p>Ciascuna parte tiene riservate le informazioni non pubbliche dell’altra di cui viene a conoscenza usando il servizio (dati commerciali, condizioni economiche, dati degli ordini, aspetti tecnici e di sicurezza) e le usa solo per eseguire il rapporto. L’obbligo vale per tutta la durata del rapporto e per i due anni successivi, e non si applica alle informazioni già pubbliche o che la legge o un’autorità impongono di comunicare. Il trattamento dei dati personali resta regolato dall’Allegato A.</p>
+          <h2>15. Forza maggiore</h2>
+          <p>Nessuna parte risponde di ritardi o inadempimenti dovuti a cause fuori dal proprio ragionevole controllo, come guasti di rete o dell’energia elettrica, interruzioni dei fornitori di hosting, comunicazioni o SMS, attacchi informatici nonostante misure adeguate, eventi naturali, provvedimenti delle autorità. Se l’impedimento dura più di 30 giorni, ciascuna parte può recedere dal rapporto con comunicazione scritta, senza penali.</p>
+          <h2>16. Cessione del contratto</h2>
+          <p>Il Cliente non può cedere il contratto né i diritti e gli obblighi che ne derivano senza il consenso scritto del Fornitore. Il Fornitore può cedere il contratto a un’impresa che prosegue il servizio, dandone comunicazione al Cliente, che in tal caso può recedere.</p>
+          <h2>17. Assistenza</h2>
           <p>Per problemi di accesso, malfunzionamenti o dubbi sull’uso puoi scrivere dalla pagina <a href="/assistenza">Assistenza</a>. Indica il tuo ruolo, che cosa stavi facendo e, se possibile, uno screenshot.</p>
-          <h2>15. Modifiche ai Termini</h2>
+          <h2>18. Modifiche ai Termini</h2>
           <p>Il Fornitore può aggiornare questi Termini, per esempio per nuove funzioni o per modifiche di legge. La versione in vigore è sempre quella pubblicata all’indirizzo /termini, con la data di ultima modifica. Per le modifiche rilevanti gli utenti saranno avvisati tramite i canali appropriati; continuare a usare il servizio dopo la pubblicazione costituisce accettazione della nuova versione.</p>
-          <h2>16. Legge applicabile e foro competente</h2>
+          <h2>19. Legge applicabile e foro competente</h2>
           <p>I presenti Termini sono regolati dalla legge italiana. Per qualsiasi controversia tra il Fornitore e un Cliente che agisce per scopi professionali è competente in via esclusiva il Foro di Trani. Se l’utente è un consumatore, restano ferme le tutele inderogabili previste dalla legge, compreso il foro del luogo di residenza o domicilio.</p>
-          <h2>17. Contatti</h2>
+          <h2>20. Contatti</h2>
           <p>Per domande sui presenti Termini scrivi al Fornitore all’indirizzo indicato al punto 1.</p>
+          <h2 id="approvazione-clausole">
+            21. Approvazione specifica delle clausole
+          </h2>
+          <p>Ai sensi degli artt. 1341 e 1342 del Codice civile il Cliente dichiara di aver letto con attenzione e di approvare specificamente, con un’apposita accettazione separata da quella dei presenti Termini, le clausole seguenti:</p>
+          <ul>
+            <li>punto 4, ultimo periodo (modifica e sospensione di singole funzioni);</li>
+            <li>punto 5, ultimo periodo, e punto 10, «Pagamento non riuscito» (sospensione dell’account e dell’accesso);</li>
+            <li>punto 10, «Addebito automatico», «Variazioni del canone» e «Limiti d’uso e SMS» (addebito automatico, limiti e consumo);</li>
+            <li>punto 11 (servizio «così com’è» e interruzioni);</li>
+            <li>punto 12 (limitazione di responsabilità);</li>
+            <li>punto 13 (rinnovo mensile, disdetta e assenza di rimborso);</li>
+            <li>punto 15 (forza maggiore);</li>
+            <li>punto 16 (cessione del contratto);</li>
+            <li>punto 18 (modifiche ai Termini);</li>
+            <li>punto 19 (legge applicabile e foro competente di Trani).</li>
+          </ul>
+          <p>L’accettazione dei Termini e l’approvazione specifica di queste clausole sono registrate dalla piattaforma, con data, utente e versione dei Termini, alla creazione dell’attività o al primo accesso dell’amministratore.</p>
+          <h2>Allegato A – Trattamento dei dati personali (art. 28 GDPR)</h2>
+          <p>Questo allegato è la nomina del Fornitore a Responsabile del trattamento da parte del Cliente e fa parte del contratto.</p>
+          <h3>A1. Ruoli, oggetto e durata</h3>
+          <p>Il Cliente è Titolare del trattamento dei dati che inserisce o raccoglie con la piattaforma; il Fornitore li tratta per suo conto, per fornire il servizio e per la durata del contratto.</p>
+          <h3>A2. Dati e interessati</h3>
+          <ul>
+            <li><strong>Interessati:</strong> utenti e corrieri del Cliente, destinatari delle consegne.</li>
+            <li><strong>Dati:</strong> email e identificativo degli utenti; nome, indirizzo e telefono dei destinatari; dati e note degli ordini; fotografie e firma di consegna; posizione dei corrieri durante la consegna; dati tecnici di accesso.</li>
+          </ul>
+          <h3>A3. Obblighi del Fornitore</h3>
+          <ul>
+            <li>Tratta i dati solo su istruzione documentata del Cliente, che sono questi Termini e le funzioni della piattaforma, e informa il Cliente se ritiene che un’istruzione violi la legge.</li>
+            <li>Garantisce che le persone autorizzate al trattamento siano vincolate alla riservatezza.</li>
+            <li>Adotta misure di sicurezza adeguate (art. 32): comunicazioni cifrate (HTTPS), password conservate in forma cifrata, accesso ai dati limitato per ruolo e per azienda, sessioni con scadenza, registri tecnici degli accessi e copie di sicurezza periodiche su un server separato situato in Italia.</li>
+            <li>Assiste il Cliente nel rispondere alle richieste degli interessati e negli obblighi degli artt. 32-36 GDPR.</li>
+          </ul>
+          <h3>A4. Verifiche e ispezioni</h3>
+          <p>Il Fornitore mette a disposizione del Cliente le informazioni necessarie a dimostrare il rispetto di questo allegato e consente verifiche e ispezioni (audit), anche tramite un revisore incaricato dal Cliente e vincolato alla riservatezza. Il Cliente le richiede con almeno 15 giorni di preavviso, non più di una volta l’anno salvo violazioni accertate, in orari lavorativi e in modo da non ostacolare il servizio; i costi sono a carico del Cliente.</p>
+          <h3>A5. Fornitori (sub-responsabili)</h3>
+          <p>Il Cliente autorizza in via generale il Fornitore a usare i fornitori elencati nell’<a href="/privacy">informativa sulla privacy</a>, con i compiti seguenti:</p>
+          <ul>
+            <li>Cloudflare (distribuzione delle pagine web e passaggio del traffico, API compresa)</li>
+            <li>Resend (invio delle email del servizio)</li>
+            <li>Vonage (invio degli SMS ai destinatari delle consegne)</li>
+            <li>Telegram (avvisi tecnici interni su errori e controlli del servizio)</li>
+            <li>Stripe (pagamento del canone: tratta i dati di pagamento dell’amministratore dell’attività, non i dati degli ordini)</li>
+            <li>Google (mappe, suggerimento degli indirizzi e caratteri tipografici)</li>
+            <li>OpenStreetMap (mappe)</li>
+          </ul>
+          <p>Il Fornitore impone a ciascun fornitore obblighi di protezione dei dati adeguati e risponde verso il Cliente del loro operato. Comunica al Cliente ogni aggiunta o sostituzione di fornitori con almeno 15 giorni di preavviso; entro questo termine il Cliente può opporsi per motivi legittimi legati alla protezione dei dati e, se non si trova una soluzione, recedere dal contratto.</p>
+          <h3>A6. Trasferimenti fuori dall’Unione Europea</h3>
+          <p>I dati sono trasferiti fuori dall’UE solo se necessario per erogare il servizio secondo le istruzioni del Cliente, e solo verso fornitori che offrono garanzie adeguate (Data Privacy Framework o clausole contrattuali standard), indicate per ciascun fornitore nell’informativa sulla privacy.</p>
+          <h3>A7. Violazione dei dati</h3>
+          <p>Il Fornitore informa il Cliente senza ingiustificato ritardo e comunque entro 48 ore da quando viene a conoscenza di una violazione dei dati personali, con le informazioni disponibili per la notifica all’autorità di controllo.</p>
+          <h3>A8. Fine del contratto</h3>
+          <p>Alla cessazione del contratto il Fornitore, a scelta del Cliente, restituisce o cancella i dati entro 30 giorni dalla richiesta o dalla cessazione. I dati restano nelle copie di sicurezza per ulteriori 20 giorni al massimo e sono poi eliminati con la loro rotazione. I periodi di conservazione durante il contratto sono quelli indicati nell’informativa sulla privacy.</p>
+          <h3>A9. Obblighi del Cliente come Titolare</h3>
+          <p>Il Cliente è responsabile della base giuridica del trattamento, dell’informativa ai propri collaboratori e ai destinatari delle consegne, della correttezza dei dati inseriti e degli adempimenti sulla posizione dei corrieri indicati al punto 6.</p>
         </article>
       </div>
     </main>

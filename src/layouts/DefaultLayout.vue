@@ -24,6 +24,7 @@
     <!-- Il footer non e' 'app': senza margine finisce sotto la barra laterale
     (rail da 56px) e su laptop il testo a sinistra resta coperto. -->
     <Footer :class="{ 'footer-rail': !companyBlocked }" />
+    <TermsConsentDialog />
   </v-app>
 </template>
 
@@ -35,6 +36,7 @@ import AppBar from '@/layouts/AppBar';
 import Footer from '@/layouts/FooterBar';
 import NavigationDrawer from '@/layouts/NavigationDrawer';
 import BlockedCompany from '@/components/BlockedCompany';
+import TermsConsentDialog from '@/components/TermsConsentDialog';
 
 import { useTheme } from 'vuetify';
 import { storeToRefs } from 'pinia';
