@@ -3,6 +3,7 @@ import { createHttpClient } from 'generic-module';
 import router from '@/plugins/router';
 import session from '@/utils/session';
 import { useUserStore } from '@/stores/user';
+import { useTermsAcceptanceStore } from '@/stores/termsAcceptance';
 
 
 const hostname = import.meta.env.VITE_HOSTNAME;
@@ -50,9 +51,17 @@ const markBlocked = (data) => {
   if (userStore.company) userStore.company = { ...userStore.company, blocked: true };
 };
 
+// Stesso discorso per i Termini d'uso non ancora accettati dall'attivita': il
+// backend blocca l'API e la finestra di accettazione deve uscire subito.
+const markTermsPending = (data) => {
+  if (data?.status != 'terms_not_accepted') return;
+  useTermsAcceptanceStore().accepted = false;
+};
+
 const detectingBlock = (request) => (endpoint, method, options, func) =>
   request(endpoint, method, options, (data) => {
     markBlocked(data);
+    markTermsPending(data);
     if (func) func(data);
   });
 

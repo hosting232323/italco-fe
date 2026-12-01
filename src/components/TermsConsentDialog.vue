@@ -46,7 +46,7 @@
                 rel="noopener"
                 @click.stop
               >punto 21</a>
-              dei Termini (artt. 1341 e 1342 c.c.), tra cui limitazione di responsabilità, sospensione, rinnovo e foro competente.
+              dei Termini (artt. 1341 e 1342 c.c.), tra cui limitazione di responsabilità, sospensione, modifiche, rinnovo, cessione e foro competente.
             </span>
           </template>
         </v-checkbox>

@@ -18,7 +18,7 @@
             della piattaforma Hubstra e dell’app Hubstra Delivery
           </p>
           <p class="privacy-date">
-            Data di ultima modifica: 27/11/2026
+            Data di ultima modifica: 01/12/2026
           </p>
           <p>I presenti Termini regolano l’uso dei servizi Hubstra: il sito e il modulo di richiesta demo, la piattaforma web di gestione ordini, consegne e RAEE, il tracciamento pubblico dell’ordine e l’app mobile <strong>Hubstra Delivery</strong> per iOS e Android. Per usare i servizi il Cliente li accetta, insieme alle clausole indicate al punto 21, con le modalità descritte in quel punto. Se utilizzi la piattaforma per conto di un’azienda, dichiari di avere il potere di vincolarla.</p>
           <h2>1. Chi fornisce il servizio</h2>
@@ -99,7 +99,7 @@
           <h2>17. Assistenza</h2>
           <p>Per problemi di accesso, malfunzionamenti o dubbi sull’uso puoi scrivere dalla pagina <a href="/assistenza">Assistenza</a>. Indica il tuo ruolo, che cosa stavi facendo e, se possibile, uno screenshot.</p>
           <h2>18. Modifiche ai Termini</h2>
-          <p>Il Fornitore può aggiornare questi Termini, per esempio per nuove funzioni o per modifiche di legge. La versione in vigore è sempre quella pubblicata all’indirizzo /termini, con la data di ultima modifica. Per le modifiche rilevanti gli utenti saranno avvisati tramite i canali appropriati; continuare a usare il servizio dopo la pubblicazione costituisce accettazione della nuova versione.</p>
+          <p>Il Fornitore può aggiornare questi Termini, per esempio per nuove funzioni o per modifiche di legge. La versione in vigore è sempre quella pubblicata all’indirizzo /termini, con la data di ultima modifica. Le correzioni e i chiarimenti che non incidono sui diritti del Cliente hanno effetto dalla pubblicazione. Le modifiche rilevanti sono comunicate al Cliente con almeno 30 giorni di preavviso e devono essere accettate di nuovo dall’amministratore con la stessa finestra di accettazione mostrata all’accesso; fino ad allora continua ad applicarsi la versione già accettata. Se non le accetta, il Cliente può recedere dal contratto con effetto dall’entrata in vigore delle modifiche, senza penali.</p>
           <h2>19. Legge applicabile e foro competente</h2>
           <p>I presenti Termini sono regolati dalla legge italiana. Per qualsiasi controversia tra il Fornitore e un Cliente che agisce per scopi professionali è competente in via esclusiva il Foro di Trani. Se l’utente è un consumatore, restano ferme le tutele inderogabili previste dalla legge, compreso il foro del luogo di residenza o domicilio.</p>
           <h2>20. Contatti</h2>
@@ -111,16 +111,14 @@
           <ul>
             <li>punto 4, ultimo periodo (modifica e sospensione di singole funzioni);</li>
             <li>punto 5, ultimo periodo, e punto 10, «Pagamento non riuscito» (sospensione dell’account e dell’accesso);</li>
-            <li>punto 10, «Addebito automatico», «Variazioni del canone» e «Limiti d’uso e SMS» (addebito automatico, limiti e consumo);</li>
-            <li>punto 11 (servizio «così com’è» e interruzioni);</li>
-            <li>punto 12 (limitazione di responsabilità);</li>
+            <li>punto 10, «Variazioni del canone» e «Limiti d’uso e SMS» (modifica del canone e limiti all’uso);</li>
+            <li>punto 11 (servizio «così com’è» e interruzioni) e punto 12 (limitazione di responsabilità);</li>
             <li>punto 13 (rinnovo mensile, disdetta e assenza di rimborso);</li>
-            <li>punto 15 (forza maggiore);</li>
             <li>punto 16 (cessione del contratto);</li>
             <li>punto 18 (modifiche ai Termini);</li>
-            <li>punto 19 (legge applicabile e foro competente di Trani).</li>
+            <li>punto 19, solo il foro competente di Trani.</li>
           </ul>
-          <p>L’accettazione dei Termini e l’approvazione specifica di queste clausole sono registrate dalla piattaforma, con data, utente e versione dei Termini, alla creazione dell’attività o al primo accesso dell’amministratore.</p>
+          <p>L’accettazione dei Termini e l’approvazione specifica di queste clausole sono registrate dalla piattaforma, con data, utente, indirizzo IP e versione dei Termini, alla creazione dell’attività o al primo accesso dell’amministratore.</p>
           <h2>Allegato A – Trattamento dei dati personali (art. 28 GDPR)</h2>
           <p>Questo allegato è la nomina del Fornitore a Responsabile del trattamento da parte del Cliente e fa parte del contratto.</p>
           <h3>A1. Ruoli, oggetto e durata</h3>

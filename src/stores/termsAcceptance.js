@@ -9,7 +9,9 @@ import { defineStore } from 'pinia';
 export const useTermsAcceptanceStore = defineStore('termsAcceptance', {
   state: () => ({
     version: '',
-    accepted: true,
+    // Non accettato finche' il backend non dice il contrario: se la lettura fallisce
+    // la finestra deve comunque uscire, non sparire.
+    accepted: false,
     message: ''
   }),
   actions: {
