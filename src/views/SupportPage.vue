@@ -22,11 +22,7 @@
           <h2>Come contattarci</h2>
           <p>
             Scrivi a
-            <a
-              v-if="supportEmail"
-              :href="`mailto:${supportEmail}`"
-            >{{ supportEmail }}</a>
-            <strong v-else>[DA COMPLETARE: email di assistenza]</strong>.
+            <a :href="`mailto:${supportEmail}`">{{ supportEmail }}</a>.
           </p>
           <h2>Prima di scriverci</h2>
           <p>Per aiutarti più in fretta indica:</p>
@@ -37,7 +33,7 @@
             <li>che cosa stavi facendo quando è comparso il problema, con uno screenshot se puoi</li>
           </ul>
           <h2>Privacy e dati personali</h2>
-          <p>Per le richieste sui tuoi dati personali consulta l’<a href="/privacy">informativa sulla privacy</a>.</p>
+          <p>Per le richieste sui tuoi dati personali consulta l’<a href="/privacy">informativa sulla privacy</a>. Le regole di utilizzo del servizio sono nei <a href="/termini">termini e condizioni d’uso</a>.</p>
           <h2>Vuoi usare Hubstra nella tua azienda?</h2>
           <p>Scopri come funziona e richiedi una demo dalla <a href="/">pagina principale</a>.</p>
         </article>
@@ -62,7 +58,7 @@ import LandingFooter from '@/components/landing/LandingFooter.vue';
 import LandingHeader from '@/components/landing/LandingHeader.vue';
 import LandingMenuDialog from '@/components/landing/LandingMenuDialog.vue';
 
-// Email di assistenza pubblica. Vuota = la pagina mostra il segnaposto: non va online senza.
+// Email di assistenza pubblica, la stessa indicata nell'informativa privacy.
 const supportEmail = 'giovanni.colasanto@fastsite.it';
 
 const previousTitle = document.title;
