@@ -1,7 +1,7 @@
 <template>
   <v-dialog
     :model-value="open"
-    persistent
+    :persistent="required"
     max-width="560"
   >
     <v-card rounded="xl">
@@ -10,7 +10,13 @@
       </v-card-title>
       <v-card-text>
         <p class="mb-4">
-          Per continuare a usare Hubstra, l'amministratore dell'attività deve accettare i Termini d'uso.
+          <template v-if="required">
+            Per continuare a usare Hubstra, l'amministratore dell'attività deve accettare i Termini d'uso.
+          </template>
+          <template v-else>
+            I Termini d'uso sono stati aggiornati e diventano obbligatori dal {{ effectiveDate }}.
+            Fino ad allora vale la versione che l'attività ha già accettato: puoi accettare ora o più tardi.
+          </template>
           Vale per tutta l'attività e viene registrato con la data e la versione dei Termini.
         </p>
         <v-checkbox
@@ -62,6 +68,12 @@
       </v-card-text>
       <v-card-actions class="justify-end flex-wrap ga-2 pa-4">
         <v-btn
+          v-if="!required"
+          text="Più tardi"
+          variant="text"
+          @click="dismissed = true"
+        />
+        <v-btn
           prepend-icon="mdi-logout"
           text="Esci"
           variant="text"
@@ -95,22 +107,29 @@ const router = useRouter();
 const userStore = useUserStore();
 const termsStore = useTermsAcceptanceStore();
 const { role } = storeToRefs(userStore);
-const { accepted, message } = storeToRefs(termsStore);
+const { accepted, required, effectiveFrom, message } = storeToRefs(termsStore);
 
 const terms = ref(false);
 const specificClauses = ref(false);
 const loading = ref(false);
 const checked = ref(false);
+const dismissed = ref(false);
 
 // Solo l'admin dell'attività: il super admin la gestisce da fuori e gli altri
 // ruoli non accettano per conto dell'azienda.
 const isAdmin = computed(() => role.value == 'Admin');
-const open = computed(() => isAdmin.value && checked.value && !accepted.value);
+const open = computed(() => isAdmin.value && checked.value && !accepted.value && !(dismissed.value && !required.value));
+const effectiveDate = computed(() =>
+  effectiveFrom.value ? new Date(effectiveFrom.value).toLocaleDateString('it-IT') : ''
+);
 
 const accept = () => {
   loading.value = true;
-  termsStore.accept(() => {
+  termsStore.accept((data) => {
     loading.value = false;
+    // Le pagine aperte prima dell'accettazione hanno ricevuto terms_not_accepted al posto
+    // dei dati: ricaricare la rotta le fa rileggere.
+    if (data.status == 'ok') router.go(0);
   });
 };
 

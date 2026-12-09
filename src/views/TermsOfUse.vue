@@ -118,7 +118,7 @@
             <li>punto 18 (modifiche ai Termini);</li>
             <li>punto 19, solo il foro competente di Trani.</li>
           </ul>
-          <p>L’accettazione dei Termini e l’approvazione specifica di queste clausole sono registrate dalla piattaforma, con data, utente, indirizzo IP e versione dei Termini, alla creazione dell’attività o al primo accesso dell’amministratore.</p>
+          <p>L’accettazione dei Termini e l’approvazione specifica di queste clausole sono registrate dalla piattaforma, con data, utente, indirizzo IP e versione dei Termini, al primo accesso dell’amministratore.</p>
           <h2>Allegato A – Trattamento dei dati personali (art. 28 GDPR)</h2>
           <p>Questo allegato è la nomina del Fornitore a Responsabile del trattamento da parte del Cliente e fa parte del contratto.</p>
           <h3>A1. Ruoli, oggetto e durata</h3>

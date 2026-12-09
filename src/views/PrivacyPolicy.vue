@@ -158,7 +158,7 @@
                 <li>Telegram: avvisi tecnici interni su errori e controlli del servizio</li>
                 <li>Stripe: gestione dell’abbonamento e dei pagamenti delle aziende clienti; i dati della carta sono inseriti direttamente su Stripe e non transitano dai server del Titolare</li>
                 <li>Google: mappe e suggerimento degli indirizzi nei moduli degli operatori, e caratteri tipografici (Google Fonts) caricati dalle pagine del sito e della piattaforma, che comportano la trasmissione dell’indirizzo IP a Google</li>
-                <li>OpenStreetMap: mappe e tracciati sulle mappe, che comportano la trasmissione dell’indirizzo IP e dell’area visualizzata ai server della Fondazione OpenStreetMap</li>
+                <li>OpenStreetMap: immagini delle mappe, che comportano la trasmissione dell’indirizzo IP e dell’area visualizzata ai server della Fondazione OpenStreetMap</li>
               </ul>
             </li>
             <li>Servizi gestiti direttamente dal Titolare sui propri server in Italia: parte delle ricerche di indirizzi e il calcolo dei percorsi (OSRM)</li>

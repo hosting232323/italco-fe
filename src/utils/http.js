@@ -55,7 +55,9 @@ const markBlocked = (data) => {
 // backend blocca l'API e la finestra di accettazione deve uscire subito.
 const markTermsPending = (data) => {
   if (data?.status != 'terms_not_accepted') return;
-  useTermsAcceptanceStore().accepted = false;
+  const termsStore = useTermsAcceptanceStore();
+  termsStore.accepted = false;
+  termsStore.required = true;
 };
 
 const detectingBlock = (request) => (endpoint, method, options, func) =>

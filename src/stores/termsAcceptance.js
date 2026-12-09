@@ -9,6 +9,10 @@ import { defineStore } from 'pinia';
 export const useTermsAcceptanceStore = defineStore('termsAcceptance', {
   state: () => ({
     version: '',
+    // Data da cui la nuova versione blocca l'admin (YYYY-MM-DD) e se sta gia' bloccando:
+    // finche' non blocca, la finestra si puo' chiudere (vedi TERMS_EFFECTIVE_DATE in hubstra-be).
+    effectiveFrom: '',
+    required: true,
     // Non accettato finche' il backend non dice il contrario: se la lettura fallisce
     // la finestra deve comunque uscire, non sparire.
     accepted: false,
@@ -20,6 +24,8 @@ export const useTermsAcceptanceStore = defineStore('termsAcceptance', {
         if (data.status == 'ok') {
           this.version = data.version;
           this.accepted = data.accepted;
+          this.effectiveFrom = data.effective_from || '';
+          this.required = data.required !== false;
         }
         if (func) func(data);
       });
